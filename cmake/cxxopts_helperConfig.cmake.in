@@ -1,3 +1,7 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Patrick Lavoie
+# https://github.com/lavoiepatrick/cxxopts-helper
+
 @PACKAGE_INIT@
 
 include("${CMAKE_CURRENT_LIST_DIR}/cxxopts_helperTargets.cmake")

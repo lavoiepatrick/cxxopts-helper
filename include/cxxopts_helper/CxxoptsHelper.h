@@ -1,3 +1,7 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Patrick Lavoie
+// https://github.com/lavoiepatrick/cxxopts-helper
+
 #pragma once
 
 #include <chrono>
@@ -507,9 +511,12 @@ public:
 		else if( argc > 0 && argv[ 0 ] != nullptr )
 		{
 			std::error_code ec;
-			const auto exePath = std::filesystem::weakly_canonical( std::filesystem::path( argv[ 0 ] ), ec );
-			const auto appDir = ec ? std::filesystem::path( argv[ 0 ] ).parent_path( ) : exePath.parent_path( );
-			const auto appName = ( ec ? std::filesystem::path( argv[ 0 ] ) : exePath ).stem( ).string( );
+			const auto exePath =
+				std::filesystem::weakly_canonical( std::filesystem::path( argv[ 0 ] ), ec );
+			const auto appDir =
+				ec ? std::filesystem::path( argv[ 0 ] ).parent_path( ) : exePath.parent_path( );
+			const auto appName =
+				( ec ? std::filesystem::path( argv[ 0 ] ) : exePath ).stem( ).string( );
 			if( !appName.empty( ) )
 			{
 				const auto baseDir = appDir.empty( ) ? std::filesystem::current_path( ) : appDir;

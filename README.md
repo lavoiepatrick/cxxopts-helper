@@ -69,3 +69,7 @@ int main(int argc, const char** argv) {
 ### Automatic Config Overrides
 
 When `binder.parse(argc, argv)` runs without an explicit config flag, it automatically looks for `<executable_name>.args`, `<executable_name>.yaml`, or `<executable_name>.yml` next to the executable and applies them as default values before applying CLI flags.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
