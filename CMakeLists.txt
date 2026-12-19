@@ -47,8 +47,8 @@ install(FILES
     DESTINATION ${CMAKE_INSTALL_LIBDIR}/cmake/cxxopts_helper
 )
 
-option(BUILD_TESTING "Build cxxopts_helper unit tests" ${PROJECT_IS_TOP_LEVEL})
-if(BUILD_TESTING)
+option(CXXOPTS_HELPER_BUILD_TESTS "Build cxxopts_helper unit tests" ${PROJECT_IS_TOP_LEVEL})
+if(CXXOPTS_HELPER_BUILD_TESTS)
     enable_testing()
     add_subdirectory(tests)
 endif()
